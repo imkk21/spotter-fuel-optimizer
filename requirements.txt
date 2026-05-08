@@ -1,0 +1,6 @@
+Django==5.2
+djangorestframework==3.16.0
+openrouteservice==2.3.3
+geopy==2.4.1
+django-cors-headers==4.7.0
+requests==2.32.3
